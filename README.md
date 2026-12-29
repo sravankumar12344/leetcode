@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/sravankumar12344/leetcode/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/sravankumar12344/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sravankumar12344/leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/sravankumar12344/leetcode/tree/master/0056-merge-intervals) |
 | [0136-single-number](https://github.com/sravankumar12344/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sravankumar12344/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sravankumar12344/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sravankumar12344/leetcode/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/sravankumar12344/leetcode/tree/master/0056-merge-intervals) |
 | [0268-missing-number](https://github.com/sravankumar12344/leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sravankumar12344/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Number Theory
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/sravankumar12344/leetcode/tree/master/0092-reverse-linked-list-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/sravankumar12344/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
