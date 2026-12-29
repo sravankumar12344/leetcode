@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/sravankumar12344/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sravankumar12344/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/sravankumar12344/leetcode/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/sravankumar12344/leetcode/tree/master/0064-minimum-path-sum) |
 | [0136-single-number](https://github.com/sravankumar12344/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sravankumar12344/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sravankumar12344/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sravankumar12344/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sravankumar12344/leetcode/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/sravankumar12344/leetcode/tree/master/0064-minimum-path-sum) |
 | [0392-is-subsequence](https://github.com/sravankumar12344/leetcode/tree/master/0392-is-subsequence) |
 ## Tree
 |  |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/sravankumar12344/leetcode/tree/master/0037-sudoku-solver) |
+| [0064-minimum-path-sum](https://github.com/sravankumar12344/leetcode/tree/master/0064-minimum-path-sum) |
 ## Algorithm X
 |  |
 | ------- |
