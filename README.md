@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravankumar12344/leetcode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/sravankumar12344/leetcode/tree/master/0012-integer-to-roman) |
 | [0037-sudoku-solver](https://github.com/sravankumar12344/leetcode/tree/master/0037-sudoku-solver) |
 | [0268-missing-number](https://github.com/sravankumar12344/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sravankumar12344/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sravankumar12344/leetcode/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/sravankumar12344/leetcode/tree/master/0012-integer-to-roman) |
 | [0069-sqrtx](https://github.com/sravankumar12344/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sravankumar12344/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sravankumar12344/leetcode/tree/master/0204-count-primes) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/sravankumar12344/leetcode/tree/master/0012-integer-to-roman) |
 | [0125-valid-palindrome](https://github.com/sravankumar12344/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sravankumar12344/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sravankumar12344/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
