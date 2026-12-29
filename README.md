@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/sravankumar12344/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/sravankumar12344/leetcode/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/sravankumar12344/leetcode/tree/master/0043-multiply-strings) |
+| [0060-permutation-sequence](https://github.com/sravankumar12344/leetcode/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/sravankumar12344/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sravankumar12344/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sravankumar12344/leetcode/tree/master/0204-count-primes) |
@@ -227,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sravankumar12344/leetcode/tree/master/0056-merge-intervals) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/sravankumar12344/leetcode/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
